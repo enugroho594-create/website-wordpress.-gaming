@@ -1,0 +1,1807 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Gameplay",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/homepage\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Shop",
+            "screenshot": "screenshots\/shop.jpg",
+            "source": "templates\/shop.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/shop\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Product",
+            "screenshot": "screenshots\/single-product.jpg",
+            "source": "templates\/single-product.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=single-product",
+            "type": "product",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product",
+                "elementor_pro_conditions": [
+                    "include\/product"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product\" template for Elementor Pro.",
+                    "This template will display on: Products."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Archive Product",
+            "screenshot": "screenshots\/archive-product.jpg",
+            "source": "templates\/archive-product.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=archive-product",
+            "type": "product-archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product-archive",
+                "elementor_pro_conditions": [
+                    "include\/product_archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product Archive\" template for Elementor Pro.",
+                    "This template will display on: All Product Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Track Order",
+            "screenshot": "screenshots\/track-order.jpg",
+            "source": "templates\/track-order.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/track-order\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Archive Blog",
+            "screenshot": "screenshots\/archive-blog.jpg",
+            "source": "templates\/archive-blog.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=archive-blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.jpg",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/testimonials\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Popups Banner",
+            "screenshot": "screenshots\/popups-banner.jpg",
+            "source": "templates\/popups-banner.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=popups-banner",
+            "type": "popup",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-popup",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "popup",
+                "elementor_pro_conditions": [
+                    "include\/singular\/front_page"
+                ],
+                "additional_template_information": [
+                    "This is a \"Popup\" template for Elementor Pro.",
+                    "This template will display on: Front Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=404-page",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Coming soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Login Page",
+            "screenshot": "screenshots\/login-page.jpg",
+            "source": "templates\/login-page.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/template-kit\/login-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Cart",
+            "screenshot": "screenshots\/cart.jpg",
+            "source": "templates\/cart.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=cart",
+            "type": "single-page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-page",
+                "elementor_pro_conditions": [
+                    "include\/singular\/page\/7"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Page\" template for Elementor Pro.",
+                    "This template will display on: Page #7."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Checkout",
+            "screenshot": "screenshots\/checkout.jpg",
+            "source": "templates\/checkout.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=checkout",
+            "type": "single-page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-page",
+                "elementor_pro_conditions": [
+                    "include\/singular\/page\/8"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Page\" template for Elementor Pro.",
+                    "This template will display on: Page #8."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "My Account",
+            "screenshot": "screenshots\/my-account.jpg",
+            "source": "templates\/my-account.json",
+            "preview_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/?elementor_library=my-account",
+            "type": "single-page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-page",
+                "elementor_pro_conditions": [
+                    "include\/singular\/page\/9"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Page\" template for Elementor Pro.",
+                    "This template will display on: Page #9."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "WooCommerce",
+            "version": "6.9.4",
+            "file": "woocommerce\/woocommerce.php",
+            "author": "Automattic"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.7.8",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.7.7",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "footer-bg.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/footer-bg-800x290.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 56938,
+            "dimensions": [
+                1440,
+                522
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/african-man-wearing-virtual-reality-headset-having-R8FMUV8"
+        },
+        {
+            "filename": "bg-newsletter.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/bg-newsletter.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 596,
+            "dimensions": [
+                540,
+                154
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "hero-home.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-home-800x389.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/single-product.json",
+                    "name": "Single Product"
+                },
+                {
+                    "source": "templates\/cart.json",
+                    "name": "Cart"
+                },
+                {
+                    "source": "templates\/checkout.json",
+                    "name": "Checkout"
+                },
+                {
+                    "source": "templates\/my-account.json",
+                    "name": "My Account"
+                }
+            ],
+            "filesize": 75838,
+            "dimensions": [
+                1440,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/african-man-wearing-virtual-reality-headset-having-R8FMUV8"
+        },
+        {
+            "filename": "bg-card.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/bg-card.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 212,
+            "dimensions": [
+                270,
+                78
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "cloud_download.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/cloud_download.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 923,
+            "dimensions": [
+                40,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "verified_user.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/verified_user.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 902,
+            "dimensions": [
+                40,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "mark_chat_read.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/mark_chat_read.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 523,
+            "dimensions": [
+                40,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "new_releases.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/new_releases.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 1163,
+            "dimensions": [
+                40,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "trend1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/trend1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 26039,
+            "dimensions": [
+                540,
+                540
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/fantasy-woman-warrior-wearing-cuirass-and-fur-hold-7XSCCUW"
+        },
+        {
+            "filename": "trend2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/trend2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 45712,
+            "dimensions": [
+                540,
+                540
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/basketball-going-through-hoop-during-game-XS7UBVB"
+        },
+        {
+            "filename": "trend3.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/trend3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 32943,
+            "dimensions": [
+                540,
+                540
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/motocross-rider-on-sportmotor-over-dust-landscape-GVWU8DP"
+        },
+        {
+            "filename": "trend4.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/trend4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 45986,
+            "dimensions": [
+                540,
+                540
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/special-forces-soldier-PC6NVW5"
+        },
+        {
+            "filename": "blur-bg1.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/blur-bg1-800x347.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/track-order.json",
+                    "name": "Track Order"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 321094,
+            "dimensions": [
+                1440,
+                624
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "shape-ellipse.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/shape-ellipse.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 24829,
+            "dimensions": [
+                321,
+                321
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "catalog-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/catalog-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 33894,
+            "dimensions": [
+                700,
+                492
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/african-man-wearing-virtual-reality-headset-having-RLSNEQT"
+        },
+        {
+            "filename": "bg-catalog.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/bg-catalog.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 363,
+            "dimensions": [
+                470,
+                172
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "category-action.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-action.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 28696,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/guns-HRWPQMF"
+        },
+        {
+            "filename": "category-adventure.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-adventure.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 17102,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/red-samurai-mascot-illustration-WRF4XCE"
+        },
+        {
+            "filename": "category-arcade.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-arcade.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 20949,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/funny-cute-marshmallow-snowmans-fun-outdoor-games--G8Y37ZM"
+        },
+        {
+            "filename": "category-fps.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-fps.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 43664,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/norwegian-soldier-in-the-forest-PTYMFQF"
+        },
+        {
+            "filename": "category-fight.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-fight.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 21663,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/boxing-training-and-punching-bag-PRKN894"
+        },
+        {
+            "filename": "category-kids.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-kids.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 15485,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/my-neighbor-totoro-cartoon-figure-DBRSNJL"
+        },
+        {
+            "filename": "category-race.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-race.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 20579,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/race-car-with-blur-G5AW84M"
+        },
+        {
+            "filename": "category-strategy.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-strategy.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 33408,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/working-at-clean-up-operation-5TKWRJF"
+        },
+        {
+            "filename": "category-simulation.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-simulation.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 17458,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/white-commercial-airplane-P9CWDA2"
+        },
+        {
+            "filename": "category-sport.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/category-sport.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                }
+            ],
+            "filesize": 25129,
+            "dimensions": [
+                420,
+                240
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/basketball-going-through-hoop-during-game-XS7UBVB"
+        },
+        {
+            "filename": "pattern-primary.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/pattern-primary-800x347.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 4087,
+            "dimensions": [
+                1440,
+                624
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "vr-gaming.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/vr-gaming.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 37526,
+            "dimensions": [
+                470,
+                485
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-playing-game-with-virtual-reality-headset-in-t-DWJM7MK"
+        },
+        {
+            "filename": "gaming-console.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/gaming-console.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 26429,
+            "dimensions": [
+                370,
+                580
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-with-joystick-playing-videogame-on-console-22QB8QZ"
+        },
+        {
+            "filename": "pattern-tertiery.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/pattern-tertiery.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 416,
+            "dimensions": [
+                370,
+                221
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "testimonials-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 6247,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 7619,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-3.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 6731,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "blur-bg2.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/blur-bg2-800x294.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 291543,
+            "dimensions": [
+                1440,
+                530
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "hero-about.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-about-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 54693,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/teenage-girl-wearing-headset-gaming-at-home-using--YZEUDBX"
+        },
+        {
+            "filename": "about-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/about-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 35700,
+            "dimensions": [
+                570,
+                491
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-adult-handsome-and-screaming-man-looking-at--UJJ5U5V"
+        },
+        {
+            "filename": "story-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/story-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 29136,
+            "dimensions": [
+                470,
+                410
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/the-guy-puts-on-green-headphones-and-plays-and-vid-9BY63VB"
+        },
+        {
+            "filename": "hero-shop.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-shop-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/shop.json",
+                    "name": "Shop"
+                },
+                {
+                    "source": "templates\/archive-product.json",
+                    "name": "Archive Product"
+                }
+            ],
+            "filesize": 51446,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-with-joystick-playing-videogame-on-console-22QB8QZ"
+        },
+        {
+            "filename": "hero-trackorder.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-trackorder-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/track-order.json",
+                    "name": "Track Order"
+                }
+            ],
+            "filesize": 42312,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-using-vr-glasses-to-play-online-video-games-7KVCAX4"
+        },
+        {
+            "filename": "trackorder-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/trackorder-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/track-order.json",
+                    "name": "Track Order"
+                }
+            ],
+            "filesize": 26633,
+            "dimensions": [
+                470,
+                404
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/surprised-little-boy-discovering-cyberspace-in-vr--ZYMJTNM"
+        },
+        {
+            "filename": "hero-blog.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-blog-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/archive-blog.json",
+                    "name": "Archive Blog"
+                }
+            ],
+            "filesize": 48605,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-and-screaming-man-looking-at-camera-and-h-JR68L7W"
+        },
+        {
+            "filename": "hero-team.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-team-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 49429,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/the-blonde-is-playing-a-computer-game-blogger-in-n-NH9M4E3"
+        },
+        {
+            "filename": "team1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 28160,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/happy-trader-cheerful-businessman-in-formal-clothe-AATBQ9C"
+        },
+        {
+            "filename": "team2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 26328,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/uses-a-laptop-writes-a-message-to-a-colleagues-mai-WUEFVTR"
+        },
+        {
+            "filename": "team3.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 45560,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-a-young-beautiful-businesswoman-in-a-s-FLYVY68"
+        },
+        {
+            "filename": "team4.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 30497,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-in-office-holding-file-folder-RCKCEEN"
+        },
+        {
+            "filename": "team5.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 47654,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-on-front-porch-XKDB5FG"
+        },
+        {
+            "filename": "team6.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 35035,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/a-farmhouse-kitchen-a-model-of-a-house-on-the-tabl-G4AVU8A"
+        },
+        {
+            "filename": "team7.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 44922,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-creative-confidently-smiling-front-of-meetin-66KC57S"
+        },
+        {
+            "filename": "team8.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/team8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 52125,
+            "dimensions": [
+                540,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-male-elementary-school-teacher-standin-HKVZWJS"
+        },
+        {
+            "filename": "hero-contact.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-contact-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 43720,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-playing-game-with-virtual-reality-headset-in-t-QJR6LJN"
+        },
+        {
+            "filename": "hero-faq.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-faq-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 62855,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-and-woman-playing-virtual-reality-together-in--ZE7ZN5R"
+        },
+        {
+            "filename": "faq1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/faq1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 41799,
+            "dimensions": [
+                740,
+                820
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/professional-esport-gamer-playing-a-game-with-gami-AQ734RN"
+        },
+        {
+            "filename": "faq2.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/faq2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 44817,
+            "dimensions": [
+                740,
+                820
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-touching-air-in-vr-glasses-38APM92"
+        },
+        {
+            "filename": "hero-testimonials.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-testimonials-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 53533,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/black-wireless-gamepads-or-joysticks-on-black-back-MNAN29U"
+        },
+        {
+            "filename": "testimonials-4.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 6442,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-5.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 6361,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-6.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 6937,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-7.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 7086,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-8.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 7343,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "testimonials-1-1.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/testimonials-1-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 7294,
+            "dimensions": [
+                100,
+                100
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collection-of-different-joyful-millennials-portrai-C7RWEU3"
+        },
+        {
+            "filename": "hero-pricing.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/hero-pricing-800x248.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 47399,
+            "dimensions": [
+                1440,
+                446
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/modern-gamepad-on-a-dark-background-3ASWFVQ"
+        },
+        {
+            "filename": "popups-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/popups-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/popups-banner.json",
+                    "name": "Popups Banner"
+                }
+            ],
+            "filesize": 48300,
+            "dimensions": [
+                600,
+                766
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-adult-handsome-and-screaming-man-looking-at--UJJ5U5V"
+        },
+        {
+            "filename": "404-bg.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/404-bg-800x389.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 40085,
+            "dimensions": [
+                1440,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamepad-in-male-hands-at-the-workplace-rest-time-w-JVEZWFG"
+        },
+        {
+            "filename": "comingsoon-bg.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/comingsoon-bg-800x569.jpg",
+            "templates": [
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming soon"
+                }
+            ],
+            "filesize": 54707,
+            "dimensions": [
+                1440,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/modern-gamepad-lies-with-keyboard-on-table-in-dark-RDW2L8K"
+        },
+        {
+            "filename": "login-sect.jpg",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/login-sect.jpg",
+            "templates": [
+                {
+                    "source": "templates\/login-page.json",
+                    "name": "Login Page"
+                }
+            ],
+            "filesize": 73745,
+            "dimensions": [
+                705,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/african-guy-isolated-on-black-background-wearing-h-R5BDMWN"
+        },
+        {
+            "filename": "login-bg.png",
+            "thumbnail_url": "https:\/\/templatekits.themewarrior.com\/gameplay\/wp-content\/uploads\/sites\/68\/2022\/10\/login-bg.png",
+            "templates": [
+                {
+                    "source": "templates\/login-page.json",
+                    "name": "Login Page"
+                }
+            ],
+            "filesize": 221193,
+            "dimensions": [
+                735,
+                1024
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
